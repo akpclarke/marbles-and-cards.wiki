@@ -6,11 +6,6 @@
 
 
 ## Developer Tools
-Build the webpack bundle: 
-
-`npm run build` 
-
-
-Start the development server: 
-
-`npm run dev` 
+NPM scripts: 
+* `npm run build` to (re)build the Webpack bundle
+* `npm run dev` to start the Webpack development server
