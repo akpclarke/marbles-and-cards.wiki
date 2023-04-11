@@ -3,5 +3,5 @@
 # Architecture
 * [[Architecture|Architecture Overview]]
 # Development Environment
-* [Environment Setup](Development Environment#environment-setup)
+* [Environment Setup](Development-Environment#environment-setup)
 * [Developer Tools](Development-Environment#developer-tools)
