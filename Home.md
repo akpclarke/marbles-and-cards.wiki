@@ -1,4 +1,4 @@
 # Planning Documents
 * Objectives
 # Architecture Documents
-* Architecture
+* [[Architecture|Architecture]]
