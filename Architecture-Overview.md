@@ -1,6 +1,7 @@
 # Technologies Used
 ## Server
-### Node JS (planned)
+### Node.js (planned)
+Node.js lets us to run JavaScript outside the context of a browser, which allows us to build and run our backend using JavaScript
 
 ## Client
 ### Phaser 3
