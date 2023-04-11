@@ -19,8 +19,9 @@ Each player begins with 3 marbles on the sidelines and 1 marble on their START. 
 11. If all of a player's marbles are in their HOME or on their SIDELINE at the beginning of a round, and that player did not receive any cards that could bring a new marble into play, all of their cards can be optionally discarded at the start of the round so that their turn can be skipped for the remainder of that round. A player may choose not to do this late in the game if they believe that their teammate might be able to help them.
 12. If a player goes three rounds without being able to play at all, one of their marbles will be moved from their SIDELINE to their START at the beginning of the third round. 
 13. If both members of a team are playing the same colour (after one player has finished) and neither player can make any move as per rule 11, all of both players' cards are discarded automatically and their turns are skipped for the remainder of the round. This counts as one single round for the purpose of rule 12.
-14. No marble can enter another player's HOME. As such, marbles that are in their HOME are safe, unless they are intentionally moved backwards out of the HOME by the player (using a 4 card). This optional move does not count as a possible move for the purpose of rule 4. This implies that the Jack cannot trade places with a marble that has already reached its HOME.
-15. The game ends when all 8 of one team's marbles are in their HOME. That team is declared the winning team.
+14. No marble can enter another player's HOME. As such, marbles that are in their HOME are safe, unless they are intentionally moved backwards out of the HOME by the player (using a 4 card). This optional move does not count as a possible move for the purpose of rule 4. This implies that the Jack card can't trade places with a marble that has already reached its HOME.
+15. A marble can't pass or eliminate other marbles within their HOME. Marbles in the HOME will always stay in the order in which they entered.
+16. The game ends when all 8 of one team's marbles are in their HOME. That team is declared the winning team.
 
 ## Cards
 **Ace:** Bring a marble into play from the SIDELINE **OR** move a marble forward by 1 tile
@@ -53,4 +54,4 @@ Each player begins with 3 marbles on the sidelines and 1 marble on their START. 
 * **Temporary Immunity:** Only marbles that have freshly entered the game and have never moved from their START position have immunity and can't be eliminated or passed.
 * **No Mercy:** A player needs an Ace or a King to bring any of their marbles in from the SIDELINE, even if it has been more than 3 rounds since they have last played.
 * **No Forced Suicide:** If the only move available to a player would result in them eliminating one of their own marbles, they will not be forced to make that move and will instead be given the option to discard a card.
-
+* **Bouncy House:** Marbles can jump over other marbles within their HOME.
