@@ -5,4 +5,4 @@
 4. Port 3D game to mobile
 
 # Vision
-* 3D game for all platforms, including web
+3D game for all platforms, including web
