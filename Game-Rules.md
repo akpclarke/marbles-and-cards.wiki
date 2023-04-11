@@ -6,6 +6,7 @@ Each player begins with 3 marbles on the sidelines and 1 marble on their START. 
 
 ## Rules (Default)
 1. A turn consists of a player selecting a card from their hand and moving one of their marbles by the amount corresponding to the selected card (see Cards) clockwise around the board. Each tile is counted regardless of whether it is occupied.
+
 2. A round consists of all players playing through their entire hand of cards.
 3. In the first round, 5 cards are given to each player, all randomly selected from the same deck of cards. For the next two rounds, each player will only receive 4 cards per round. After the entire deck has been played (every third round), all the cards will be collected and re-shuffled. Each player will then be given 5 cards again (and then 4 for the next two rounds) as the cycle repeats.
 4. When a player moves their marble, if it lands on another marble, that other marble is eliminated. It does not matter which team that marble belongs to. In other words, it is entirely possible to eliminate your own marbles as well as your teammate's marbles.
