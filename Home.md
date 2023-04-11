@@ -6,4 +6,4 @@
 * [[Environment Setup|Development Environment]]
 * [Environment Setup](Development Environment)
 * [[Developer Tools|Development Environment]]
-* [Development Environment](https://github.com/akpclarke/marbles-and-cards/wiki/Development-Environment#developer-tools)
+* [Developer Tools](Development-Environment#developer-tools)
