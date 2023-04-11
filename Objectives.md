@@ -4,5 +4,5 @@
 * Update for 3D graphics
 * Port 3D game to mobile
 
-# Vision:
+# Vision
 * 3D game for all platforms, including web
