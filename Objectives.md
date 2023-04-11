@@ -5,4 +5,4 @@
 1. Port 3D game to mobile
 
 # Vision
-3D game for all platforms, including web
+Accurate 3D recreation of the Marbles & Cards boards game available on all platforms, including web
